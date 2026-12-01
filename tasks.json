@@ -12,15 +12,15 @@
   "name": "신청곡 관리 패널", 
   "icon": "https://raw.githubusercontent.com/dmhsbc/source/refs/heads/main/icons/panel-icon.png", 
   "tag": "신청곡 관리 패널", 
-  "url": "https://duckmunhs.xyz/?page=panel", 
+  "url": "https://duckmunhs.xyz/panel", 
   "bounds": { "width": 1026, "height": 1003 } 
   },
   { 
   "id": "task3", 
-  "name": "라이센스 키 저장소", 
+  "name": "라이선스 키 저장소", 
   "icon": "https://raw.githubusercontent.com/dmhsbc/source/main/icons/vault-icon.png", 
   "tag": "라이센스 키 저장소", 
-  "url": "https://duckmunhs.xyz/?page=storge", 
+  "url": "https://duckmunhs.xyz/storge", 
   "bounds": { "width": 683, "height": 623 }
   },
   { 
@@ -28,7 +28,7 @@
     "name": "간편 로그인 설정", 
     "icon": "https://raw.githubusercontent.com/dmhsbc/source/main/icons/signup-icon.png", 
     "tag": "간편 로그인 설정", 
-    "url": "https://duckmunhs.xyz/?page=signup", 
+    "url": "https://duckmunhs.xyz/signup", 
     "bounds": { "width": 683, "height": 623 }
   },
   { 
