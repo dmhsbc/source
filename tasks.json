@@ -59,7 +59,7 @@
     "id": "task8", 
     "name": "유튜브", 
     "icon": "https://raw.githubusercontent.com/dmhsbc/source/refs/heads/main/icons/ytlogo-icon.png", 
-    "tag":  "광고 재생 시 자동 건너띄기", 
+    "tag":  "광고 재생 시 자동 건너뛰기", 
     "url": "https://www.youtube.com/", 
     "bounds": { "width": 1562, "height": 936 }
   },
@@ -82,7 +82,7 @@
   { 
     "id": "task11", 
     "name": "스탯 서비스 공지 발송 패널", 
-    "icon": "https://raw.githubusercontent.com/dmhsbc/source/main/icons/status-icon.png", 
+    "icon": "https://raw.githubusercontent.com/dmhsbc/source/main/icons/notice-icon.png", 
     "tag":  "스탯 서비스 공지 발송 패널", 
     "url": "https://duckmunhs.xyz/?page=statuspanel", 
     "bounds": { "width": 1026, "height": 1003 } 
@@ -91,7 +91,7 @@
   { 
     "id": "task12", 
     "name": "TV화면모드", 
-    "icon": "https://raw.githubusercontent.com/dmhsbc/source/main/icons/main-icon.png", 
+    "icon": "https://raw.githubusercontent.com/dmhsbc/source/main/icons/tvmode-icon.png", 
     "tag":  "현재 신청곡 재생 상태/신청곡 목록 TV표시용", 
     "url": "https://duckmunhs.xyz/?page=statuspanel", 
     "bounds": { "width": 1562, "height": 936 }
@@ -101,8 +101,8 @@
   { 
     "id": "task13", 
     "name": "사이트 어드레서", 
-    "icon": "https://raw.githubusercontent.com/dmhsbc/source/main/icons/status-icon.png", 
-    "tag":  "현재 신청곡 재생 상태/신청곡 목록 TV표시용", 
+    "icon": "https://raw.githubusercontent.com/dmhsbc/source/main/icons/address-icon.png", 
+    "tag":  "테스트 사용X", 
     "url": "https://duckmunhs.xyz/?page=anel", 
     "bounds": { "width": 1026, "height": 1003 } 
   }
