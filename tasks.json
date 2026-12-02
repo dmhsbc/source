@@ -50,8 +50,8 @@
   { 
     "id": "task7", 
     "name": "이용제한 해제 신청", 
-    "icon": "https://raw.githubusercontent.com/dmhsbc/source/main/icons/note-icon.png", 
-    "tag":  "구글시트 응답", 
+    "icon": "https://raw.githubusercontent.com/dmhsbc/source/main/icons/appeal-icon.png", 
+    "tag":  "구글시트 사용X", 
     "url": "https://docs.google.com/spreadsheets/d/17ubWHXhZbGx03qUclziQ62Cpcgr2ccSg-cWxSfWVNtk/edit?resourcekey=&gid=599761382#gid=599761382", 
     "bounds": { "width": 669, "height": 900 }
   },
@@ -65,17 +65,17 @@
   },
   { 
     "id": "task9", 
-    "name": "D-Download", 
+    "name": "다운로드", 
     "icon": "https://raw.githubusercontent.com/dmhsbc/source/main/icons/download-icon.png", 
-    "tag":  "런처 다운로드", 
+    "tag":  "프로그램 다운로드 (사용X)", 
     "url": "https://duckmunhs.xyz/?page=download", 
     "bounds": { "width": 683, "height": 623 }
   },
   { 
     "id": "task10", 
-    "name": "Status", 
+    "name": "Duckmunhs.xyz Status", 
     "icon": "https://raw.githubusercontent.com/dmhsbc/source/main/icons/status-icon.png", 
-    "tag":  "스탯", 
+    "tag":  "duckmunhs.xyz 스테이터스", 
     "url": "https://duckmunhs.xyz/?page=status", 
     "bounds": { "width": 1026, "height": 1003 } 
   },
@@ -86,5 +86,25 @@
     "tag":  "스탯 서비스 공지 발송 패널", 
     "url": "https://duckmunhs.xyz/?page=statuspanel", 
     "bounds": { "width": 1026, "height": 1003 } 
+  },
+
+  { 
+    "id": "task12", 
+    "name": "TV화면모드", 
+    "icon": "https://raw.githubusercontent.com/dmhsbc/source/main/icons/main-icon.png", 
+    "tag":  "현재 신청곡 재생 상태/신청곡 목록 TV표시용", 
+    "url": "https://duckmunhs.xyz/?page=statuspanel", 
+    "bounds": { "width": 1562, "height": 936 }
+  },
+
+
+  { 
+    "id": "task13", 
+    "name": "사이트 어드레서", 
+    "icon": "https://raw.githubusercontent.com/dmhsbc/source/main/icons/status-icon.png", 
+    "tag":  "현재 신청곡 재생 상태/신청곡 목록 TV표시용", 
+    "url": "https://duckmunhs.xyz/?page=anel", 
+    "bounds": { "width": 1026, "height": 1003 } 
   }
+
 ]
